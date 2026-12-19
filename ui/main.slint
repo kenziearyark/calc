@@ -1,0 +1,57 @@
+import { VerticalBox, HorizontalBox, Button, RadioGroup } from "std-widgets.slint";
+
+export component MainWindow inherits Window {
+    callback sfx();
+    height: 850px; width: 630px;
+    background: rgba(0,0,0, 0);
+    Image {
+        source: @image-url("../assets/calc.png");
+        width: 630px;
+    }
+    Rectangle {
+        Button {
+            // MC
+            width: 80px; height: 50px;
+            x: 54px; y: 380px;
+            clicked => {
+                root.sfx()
+            }
+        } Button {
+            // MR
+            width: 80px; height: 50px;
+            x: 170px; y: 380px;
+            clicked => {
+                root.sfx()
+            }
+        } Button {
+            // DIV
+            width: 80px; height: 50px;
+            x: 499px; y: 380px;
+            clicked => {
+                root.sfx()
+            }
+        } Button {
+            // M+
+            width: 80px; height: 50px;
+            x: 382px; y: 380px;
+            clicked => {
+                root.sfx()
+            }
+        } Button {
+            // DIV
+            width: 80px; height: 50px;
+            x: 278px; y: 380px;
+            clicked => {
+                root.sfx()
+            }
+        }
+        y: 0px;
+    }
+    
+
+    Rectangle {
+        y: 125px; x: 82px;
+        width: 465px; height: 113px;
+        background: rgb(0, 70, 0);
+    }
+}

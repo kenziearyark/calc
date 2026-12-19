@@ -1,0 +1,15 @@
+# Build artifacts
+/build/
+/target/
+
+# Rust
+**/target/
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
