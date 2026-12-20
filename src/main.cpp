@@ -27,7 +27,7 @@ class Roots {
         }
         ~Roots() {
             if (init) {
-                std::cout << "CLOSED";
+                std::cout << "APP CLOSED";
                 ma_engine_uninit(&engine);
             }
         }
