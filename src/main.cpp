@@ -37,7 +37,7 @@ class Roots {
 int main() {
     Roots audio;
     audio.AUDIO_INIT();
-    
+
     auto ui = MainWindow::create();
     ui->on_sfx([&audio]() {
         audio.PLAY("assets/click.wav");
