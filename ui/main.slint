@@ -68,7 +68,7 @@ export component MainWindow inherits Window {
         x: 54px; y: 380px;
         clicked => {
             root.sfx();
-            root.DISPLAY = "0";
+            root.operator("c");
         }
     } 
     Rectangle {
@@ -131,6 +131,7 @@ export component MainWindow inherits Window {
             x: 499px; y: 380px;
             clicked => {
                 root.sfx();
+                
                 root.operator("m");
             }
         } Button {
@@ -244,7 +245,8 @@ export component MainWindow inherits Window {
             width: 80px; height: 150px;
             x: 499px; y: 380px;
             clicked => {
-                root.sfx()
+                root.sfx();
+                root.operator("+");
             }
         }  Button {
             // M+
@@ -299,7 +301,8 @@ export component MainWindow inherits Window {
             width: 80px; height: 50px;
             x: 382px; y: 380px;
             clicked => {
-                root.sfx()
+                root.sfx();
+                root.operator("=");
             }
         } Button {
             // DIV
