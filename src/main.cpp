@@ -2,7 +2,6 @@
 
 #include <cmath>
 #include <string>
-#include <format>
 #include <vector>
 #include "miniaudio.h"
 #include <iostream>
@@ -58,6 +57,7 @@ int main() {
 
         if (op == "c") {
             nums.clear();
+            ops.clear();
             ui->set_DISPLAY("0");
         } 
         
@@ -66,6 +66,33 @@ int main() {
             ops.push_back('+');
             ui->set_DISPLAY("0");
         }
+
+        if (op == "-") {
+            nums.push_back(std::stod(disp));
+            ops.push_back('-');
+            ui->set_DISPLAY("0");
+        }
+
+        if (op == "m") {
+            nums.push_back(std::stod(disp));
+            ops.push_back('m');
+            ui->set_DISPLAY("0");
+        }
+
+
+        if (op == "/") {
+            nums.push_back(std::stod(disp));
+            ops.push_back('/');
+            ui->set_DISPLAY("0");
+        }
+
+        if (op == "r") {
+            nums.push_back(std::stod(disp));
+            ops.push_back('r');
+            ui->set_DISPLAY("0");
+        }
+
+
         
         if (op == "=") {
             nums.push_back(std::stod(disp));

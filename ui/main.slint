@@ -85,7 +85,8 @@ export component MainWindow inherits Window {
             width: 80px; height: 50px;
             x: 499px; y: 380px;
             clicked => {
-                root.sfx()
+                root.sfx();
+                root.operator("/");
             }
         } Button {
             // M+
@@ -190,7 +191,8 @@ export component MainWindow inherits Window {
             width: 80px; height: 50px;
             x: 499px; y: 380px;
             clicked => {
-                root.sfx()
+                root.sfx();
+                root.operator("-");
             }
         } Button {
             // M+
@@ -227,6 +229,7 @@ export component MainWindow inherits Window {
             x: 54px; y: 380px;
             clicked => {
                 root.sfx();
+                root.operator("r");
             }
         } Button {
             // MR
@@ -282,7 +285,8 @@ export component MainWindow inherits Window {
             width: 80px; height: 50px;
             x: 54px; y: 380px;
             clicked => {
-                root.sfx()
+                root.sfx();
+                root.operator("c");
             }
         } Button {
             // MR
