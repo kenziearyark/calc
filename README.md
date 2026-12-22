@@ -1,3 +1,3 @@
 <h1>calc.</h1>
 
-<p>This is one of my first GUI app.</p>
+<p>A realistic calculator made with C++, and Slint's UI framework.</p>
