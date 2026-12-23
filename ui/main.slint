@@ -120,7 +120,7 @@ export component MainWindow inherits Window {
             x: 170px; y: 380px;
             clicked => {
                 root.sfx(); root.num(7);
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = 7;
                 } else {
                     root.DISPLAY = root.DISPLAY+"7";
@@ -142,7 +142,7 @@ export component MainWindow inherits Window {
             clicked => {
                 root.sfx();
                 root.num(9);
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = "9";
                 } else {
                     root.DISPLAY = root.DISPLAY+"9";
@@ -155,7 +155,7 @@ export component MainWindow inherits Window {
             clicked => {
                 root.sfx();
                 root.num(8);
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = "8";
                 } else {
                     root.DISPLAY = root.DISPLAY+"8";
@@ -180,7 +180,7 @@ export component MainWindow inherits Window {
             x: 170px; y: 380px;
             clicked => {
                 root.sfx();
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = 4;
                 } else {
                     root.DISPLAY = root.DISPLAY+"4";
@@ -200,7 +200,7 @@ export component MainWindow inherits Window {
             x: 382px; y: 380px;
             clicked => {
                 root.sfx();
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = 6;
                 } else {
                     root.DISPLAY = root.DISPLAY+"6";
@@ -212,7 +212,7 @@ export component MainWindow inherits Window {
             x: 278px; y: 380px;
             clicked => {
                 root.sfx();
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = 5;
                 } else {
                     root.DISPLAY = root.DISPLAY+"5";
@@ -237,7 +237,7 @@ export component MainWindow inherits Window {
             x: 170px; y: 380px;
             clicked => {
                 root.sfx();
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = 1;
                 } else {
                     root.DISPLAY = root.DISPLAY+"1";
@@ -257,7 +257,7 @@ export component MainWindow inherits Window {
             x: 382px; y: 380px;
             clicked => {
                 root.sfx();
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = 3;
                 } else {
                     root.DISPLAY = root.DISPLAY+"3";
@@ -269,7 +269,7 @@ export component MainWindow inherits Window {
             x: 278px; y: 380px;
             clicked => {
                 root.sfx();
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = "2";
                 } else {
                     root.DISPLAY = root.DISPLAY+"2";
@@ -294,7 +294,7 @@ export component MainWindow inherits Window {
             x: 170px; y: 380px;
             clicked => {
                 root.sfx();
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = 0;
                 } else {
                     root.DISPLAY = root.DISPLAY+"0";
@@ -314,7 +314,7 @@ export component MainWindow inherits Window {
             x: 278px; y: 380px;
             clicked => {
                 root.sfx();
-                if root.DISPLAY == "0" {
+                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
                     root.DISPLAY = "0.";
                 } else {
                     root.DISPLAY = root.DISPLAY+".";
