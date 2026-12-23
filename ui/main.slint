@@ -3,7 +3,7 @@ import "../assets/DSEG7-Classic/DSEG7Classic-Bold.ttf";
 
 export component MainWindow inherits Window {
     title: "calc";
-    callback sfx(); callback num(num: int); callback operator(op: string);
+    callback sfx(); callback num(num: int); callback operator(op: string); callback decimal();
 
     height: 850px; width: 630px;
     background: rgba(0,0,0, 0);
@@ -314,11 +314,7 @@ export component MainWindow inherits Window {
             x: 278px; y: 380px;
             clicked => {
                 root.sfx();
-                if root.DISPLAY == "0" || root.DISPLAY == "Error" {
-                    root.DISPLAY = "0.";
-                } else {
-                    root.DISPLAY = root.DISPLAY+".";
-                }
+                root.decimal();
             }
         }
         y: 347px;
