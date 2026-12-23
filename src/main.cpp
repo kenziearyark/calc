@@ -97,32 +97,20 @@ int main() {
         if (op == "=") {
             nums.push_back(std::stod(disp));
 
-            double temp=nums[0];
-            if (nums.size() > 0) {
-                for (int i=0; i<nums.size(); i++) {
-                    if (i == nums.size()-1) {
-                        ui->set_DISPLAY(slint::SharedString::from_number(temp));
-                        break;
-                    } else {
-                        for (int j=0; j<ops.size(); j++) {
-                            switch (ops[j]) {
-                                case '+':
-                                    temp = temp+nums[i+1]; j++; break;
-                                case '-':
-                                    temp = temp-nums[i+1]; j++; break;
-                                case 'm':
-                                    temp = temp*nums[i+1]; j++; break;
-                                case '/':
-                                    temp = temp/nums[i+1]; j++; break;
-                                case 'r':
-                                    temp = std::sqrt(nums[i]); j++; break;
-                            }
-                        }
-                    }
+            double temp = nums.front();
+            for (std::size_t i = 0; i < ops.size(); ++i) {
+                const double next = nums[i + 1];
+                switch (ops[i]) {
+                    case '+': temp += next; break;
+                    case '-': temp -= next; break;
+                    case 'm': temp *= next; break;
+                    case '/': temp /= next; break;
+                    case 'r': temp = std::sqrt(nums[i]); break;
                 }
-                nums.clear();
-                ops.clear();
             }
+            ui->set_DISPLAY(slint::SharedString::from_number(temp));
+            nums.clear();
+            ops.clear();
         }
     });
 
