@@ -49,6 +49,16 @@ int main() {
         audio.PLAY("assets/click.wav");
     });
 
+    ui->on_decimal([&ui]() {
+        const std::string display = ui->get_DISPLAY().data();
+        if (display.find('.') != std::string::npos) return;
+        if (display == "0" || display == "Error") {
+            ui->set_DISPLAY("0.");
+        } else {
+            ui->set_DISPLAY(display + ".");
+        }
+    });
+
     ui->on_operator([&] (slint::SharedString op_value) {
         const std::string op = op_value.data();
         const std::string disp = ui->get_DISPLAY().data();
