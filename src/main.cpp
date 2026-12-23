@@ -53,6 +53,8 @@ int main() {
         const std::string op = op_value.data();
         const std::string disp = ui->get_DISPLAY().data();
 
+        if (disp == "Error" && op != "c") return;
+
         double result;
 
         if (op == "c") {
@@ -87,9 +89,15 @@ int main() {
         }
 
         if (op == "r") {
-            nums.push_back(std::stod(disp));
-            ops.push_back('r');
-            ui->set_DISPLAY("0");
+            const double value = std::stod(disp);
+            if (value < 0.0) {
+                nums.clear();
+                ops.clear();
+                ui->set_DISPLAY("Error");
+            } else {
+                ui->set_DISPLAY(slint::SharedString::from_number(std::sqrt(value)));
+            }
+            return;
         }
 
 
