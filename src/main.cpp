@@ -122,7 +122,15 @@ int main() {
                     case '+': temp += next; break;
                     case '-': temp -= next; break;
                     case 'm': temp *= next; break;
-                    case '/': temp /= next; break;
+                    case '/':
+                        if (next == 0.0) {
+                            nums.clear();
+                            ops.clear();
+                            ui->set_DISPLAY("Error");
+                            return;
+                        }
+                        temp /= next;
+                        break;
                     case 'r': temp = std::sqrt(nums[i]); break;
                 }
             }
